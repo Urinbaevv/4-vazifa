@@ -1,0 +1,26 @@
+# def big_small(x, y):
+#     if x > y:
+#         return f"X son katta!"
+#     elif y > x:
+#         return f"Y son katta!"
+#     else:
+#         return f"Qiymat noto'g'ri kiritildi!"
+# x
+
+
+# def teskari(soz):
+#     x = soz[::-1]
+#     return f"{soz} ni tekarisi: {x}"
+#
+# x = input("So'zni kiriting: ")
+# print(teskari(x))
+
+
+# def katta(matn):
+#     x = matn.title()
+#     return x
+# soz = input("Matnni kiritng: ")
+# print(katta(soz))
+
+
+4-vazifa keyingi safar
